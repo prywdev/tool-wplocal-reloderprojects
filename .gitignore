@@ -1,0 +1,35 @@
+# Dependencias (se instalan con `npm install`)
+node_modules/
+
+# Compilado (se genera con `npm run build`)
+lib/
+*.js.map
+
+# Paquete para instalar en Local (se genera con `npm run package`)
+*.tgz
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Pruebas / cobertura
+coverage/
+.nyc_output/
+
+# Variables de entorno y secretos
+.env
+.env.*
+
+# Editores
+.idea/
+.vscode/
+*.swp
+
+# Ajustes locales de Claude Code
+.claude/settings.local.json
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini

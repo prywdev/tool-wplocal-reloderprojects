@@ -1,0 +1,61 @@
+{
+	"name": "local-portable-sites",
+	"productName": "Respaldos Local en Disco",
+	"version": "2.0.2",
+	"author": "PRYW",
+	"keywords": [
+		"local-addon"
+	],
+	"bgColor": "#2f7de1",
+	"icon": "icon.svg",
+	"slug": "local-portable-sites",
+	"description": "Usa un disco externo como respaldo y actualizador de tus sitios de Local: guarda la versión nueva y la anterior de cada sitio, detecta cambios al conectar el disco y baja sitios a cualquier PC con un clic.",
+	"renderer": "lib/renderer.js",
+	"main": "lib/main.js",
+	"license": "GPL-3.0-or-later",
+	"scripts": {
+		"build": "tsc",
+		"watch": "tsc --watch",
+		"lint": "biome check src",
+		"format": "biome format --write src",
+		"link-addon": "node scripts/link-addon.js",
+		"test": "node --test tests/core.test.js",
+		"package": "npm run build && npm pack"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^1.9.0",
+		"@getflywheel/local": "^10",
+		"@types/archiver": "^6.0.3",
+		"@types/node": "^20",
+		"@types/react": "^16.14.0",
+		"@types/yauzl": "^2.10.3",
+		"typescript": "^5"
+	},
+	"peerDependencies": {
+		"react": ">= 16.4.0",
+		"react-dom": ">= 16.4.0",
+		"react-router-dom": "^4.3.1"
+	},
+	"dependencies": {
+		"@getflywheel/local-components": "^17",
+		"archiver": "^7.0.1",
+		"react": "^16.14.0",
+		"react-dom": "^16.14.0",
+		"react-router-dom": "^5.1.2",
+		"yauzl": "^2.10.0"
+	},
+	"bundledDependencies": [
+		"@getflywheel/local-components",
+		"archiver",
+		"yauzl"
+	],
+	"engines": {
+		"local-by-flywheel": ">=10.1.2"
+	},
+	"files": [
+		"lib/**/*.js",
+		"icon.svg",
+		"README.md",
+		"LICENSE"
+	]
+}
